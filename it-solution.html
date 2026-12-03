@@ -29,92 +29,107 @@
 
     <!-- Modernizer JS -->
     <script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <style>
+        .service-details-block .row.align-items-center img {
+            max-width: 95%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 767px) {
+            .service-details-block .row.align-items-center img {
+                max-width: 100%;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<!-- header area start -->
-<header class="header-pos">
-    <div class="header-top black-bg">
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-lg-12 col-12">
-                    <div class="header-top-left text-center">
-                        <ul>
-                            <li><i class="fa fa-envelope" aria-hidden="true"></i> <a
-                                    href="mailto:atri@atricopier.com">atri@atricopier.com</a></li>
-                            <li><i class="fa fa-phone" aria-hidden="true"></i><a href="tel:8652277002">
-                                    +91-86522 77002</a></li>
-                            <li><i class="fa fa-map-marker" aria-hidden="true"></i> 21th Floor, 2102, P4, LBS Road, Ghatkopar (W), Mumbai.</li>
-                            <li> <i class="fa fa-clock-o" aria-hidden="true"></i> Support 24/7</li>
-                        </ul>
+    <!-- header area start -->
+    <header class="header-pos">
+        <div class="header-top black-bg">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12 col-12">
+                        <div class="header-top-left text-center">
+                            <ul>
+                                <li><i class="fa fa-envelope" aria-hidden="true"></i> <a
+                                        href="mailto:atri@atricopier.com">atri@atricopier.com</a></li>
+                                <li><i class="fa fa-phone" aria-hidden="true"></i><a href="tel:8652277002">
+                                        +91-86522 77002</a></li>
+                                <li><i class="fa fa-map-marker" aria-hidden="true"></i> 21th Floor, 2102, P4, LBS Road,
+                                    Ghatkopar (W), Mumbai.</li>
+                                <li> <i class="fa fa-clock-o" aria-hidden="true"></i> Support 24/7</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
 
-    <div class="header-top-menu  sticker d-flex align-items-center">
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="top-main-menu">
-                        <div class="categories-menu-bar">
-                            <div class="logo mr-5">
-                                <a href="index.html"><img src="assets/img/logo/logo.png" alt="brand-logo"></a>
+        <div class="header-top-menu  sticker d-flex align-items-center">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="top-main-menu">
+                            <div class="categories-menu-bar">
+                                <div class="logo mr-5">
+                                    <a href="index.html"><img src="assets/img/logo/logo.png" alt="brand-logo"></a>
+                                </div>
                             </div>
-                        </div>
-                        <div class="main-menu">
-                            <nav id="mobile-menu">
-                                <ul>
-                                    <li><a href="index.html">HOME</a></li>
-                                    <li><a href="about.html">About</a></li>
-                                  <li><a href="all_products.html">All Products</a></li>
-                                    <li><a href="#">Services<span class="lnr lnr-chevron-down"></span></a>
-                                        <ul class="dropdown">
-                                            <li><a href="mps-services.html">MPS</a></li>
-                                            <li><a href="follow-me-services.html">Follow Me Printing</a></li>
-                                            <li><a href="bulk-scaning.html">Bulk Documents Scanning</a></li>
-                                            <li><a href="it-solution.html">It Solutions</a></li>
-                                            <li><a href="digital-printing.html">In-house Digital Printing</a></li>
-                                        </ul>
-                                    </li>
-                                    <li><a href="contact-us.html">CONTACT US</a></li>
-                                    <!-- <li class="hiring"> <a class=" " href="hiring.html">HIRING</a></li> -->
-                                </ul>
-                            </nav>
-                        </div>
-                        <!-- </div> end main menu -->
-                        <div class="header-call-action">
-                            <!-- <div class="offers-menu  d-flex align-items-center pr-5">
+                            <div class="main-menu">
+                                <nav id="mobile-menu">
+                                    <ul>
+                                        <li><a href="index.html">HOME</a></li>
+                                        <li><a href="about.html">About</a></li>
+                                        <li><a href="all_products.html">All Products</a></li>
+                                        <li><a href="#">Services<span class="lnr lnr-chevron-down"></span></a>
+                                            <ul class="dropdown">
+                                                <li><a href="mps-services.html">MPS</a></li>
+                                                <li><a href="follow-me-services.html">Follow Me Printing</a></li>
+                                                <li><a href="bulk-scaning.html">Bulk Documents Scanning</a></li>
+                                                <li><a href="it-solution.html">It Solutions</a></li>
+                                                <li><a href="digital-printing.html">In-house Digital Printing</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="contact-us.html">CONTACT US</a></li>
+                                        <!-- <li class="hiring"> <a class=" " href="hiring.html">HIRING</a></li> -->
+                                    </ul>
+                                </nav>
+                            </div>
+                            <!-- </div> end main menu -->
+                            <div class="header-call-action">
+                                <!-- <div class="offers-menu  d-flex align-items-center pr-5">
                                 <img class="mx-2" src="assets/img/icon/callback.gif" alt="" style="width: 50px; ">
                                 <img class="mx-2" src="assets/img/icon/whatsapp.png" alt="" style="width: 30px;">
                             </div> -->
-                            <div class="logo">
-                                <a href="index.html"><img src="assets/img/logo/logo.png" alt="brand-logo"></a>
+                                <div class="logo">
+                                    <a href="index.html"><img src="assets/img/logo/logo.png" alt="brand-logo"></a>
+                                </div>
+                                <p><img src="assets/img/icon/WhiteExhaustedCrane-max-1mb.gif" alt=""
+                                        style="width: 35px; border: 2px solid #fff; border-radius: 50%; display: none;">
+                                    <img src="assets/img/icon/animated-printer-image-0013.gif" alt=""
+                                        style="width: 35px; height: 35px; border: 2px solid #fff; border-radius: 50%; margin-left: 10px; display: none;">
+                                </p>
+                                <!-- <p></p> -->
+                                <!-- <p class="text-danger"><span class="lnr lnr-gift text-danger"></span>Special <strong>Offers</strong></p> -->
                             </div>
-                            <p><img src="assets/img/icon/WhiteExhaustedCrane-max-1mb.gif" alt=""
-                                    style="width: 35px; border: 2px solid #fff; border-radius: 50%; display: none;"> <img
-                                    src="assets/img/icon/animated-printer-image-0013.gif" alt=""
-                                    style="width: 35px; height: 35px; border: 2px solid #fff; border-radius: 50%; margin-left: 10px; display: none;">
-                            </p>
-                            <!-- <p></p> -->
-                            <!-- <p class="text-danger"><span class="lnr lnr-gift text-danger"></span>Special <strong>Offers</strong></p> -->
                         </div>
                     </div>
-                </div>
-                <div class="col-12 d-block d-lg-none">
-                    <div class="mobile-menu"></div>
+                    <div class="col-12 d-block d-lg-none">
+                        <div class="mobile-menu"></div>
+                    </div>
                 </div>
             </div>
-        </div>
-        <!-- <div class="offers-menu  d-flex align-items-center pr-5">
+            <!-- <div class="offers-menu  d-flex align-items-center pr-5">
             <img class="mx-2" src="assets/img/icon/callback.gif" alt="" style="width: 50px; ">
             <img class="mx-2" src="assets/img/icon/whatsapp.png" alt="" style="width: 35px;">
         </div> -->
-    </div>
-</header>
-<!-- header area end -->
+        </div>
+    </header>
+    <!-- header area end -->
 
     <!-- breadcrumb area start -->
     <div class="breadcrumb-area mb-30">
@@ -135,6 +150,8 @@
     </div>
     <!-- breadcrumb area end -->
 
+
+
     <!-- service-section wrapper start -->
     <div class="product-details-main-wrapper service-section pb-50">
         <div class="container-fluid">
@@ -147,7 +164,31 @@
                 <div class="col-md-12 col-sm-12">
                     <div class="service-details-block">
                         <h3>IT Solution</h3>
-                        <img class="float-right w-50 m-3" src="assets/img/services/it-solution.jpg" alt="">
+
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <div class="benefits-printing">
+                                    <h4 class="mt-3">Objectives</h4>
+                                    <ul class="pl-3">
+                                        <li>You and your staff can focus on making your business a success rather than
+                                            worrying
+                                            about the IT.</li>
+                                        <li>Our proactive approach to maintaining your computer systems, even when they
+                                            appear
+                                            to be operating perfectly, is unique and means that the number and severity
+                                            of
+                                            problems you will encounter is massively reduced compared to the usual break
+                                            and fix
+                                            approach.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mt-4 mt-md-0 ">
+                                <img class="img-fluid w-100" src="assets/img/services/it-solution.jpg" alt="">
+                            </div>
+
+
+                        </div>
 
                         <div class="benefits-printing">
                             <h4 class="mt-3">Objectives</h4>
@@ -244,8 +285,8 @@
         </div>
     </div>
     <!-- service-section wrapper end -->
- <!-- home banner statics area -->
- <!-- <div class="banner-statics py-5">
+    <!-- home banner statics area -->
+    <!-- <div class="banner-statics py-5">
     <div class="container-fluid">
         <div class="row">
             <div class="col-lg-4 col-md-4">
@@ -267,7 +308,7 @@
         </div>
     </div>
 </div> -->
-<!-- home banner statics end -->
+    <!-- home banner statics end -->
 
 
     <!-- scroll to top -->
@@ -291,155 +332,163 @@
         <!-- <img src="assets/img/icon/s-offer1.png" alt=""> -->
         <a href="tel:918652277002" class="text-white"><i class="fa fa-phone"></i></a>
     </div> <!-- /End special-offer -->
-     <!------------- start  whatshapp button  ------------->
-    <a href="https://web.whatsapp.com/send?phone=+91-8652277002" class="whatshapp-btn desktop-wsp shadow-sm" target="_blank">
+    <!------------- start  whatshapp button  ------------->
+    <a href="https://web.whatsapp.com/send?phone=+91-8652277002" class="whatshapp-btn desktop-wsp shadow-sm"
+        target="_blank">
         <i class="fa fa-whatsapp whatsapp-l"></i>
     </a>
-    <a href="https://wa.me/918652277002" data-action="share/whatsapp/share" class="whatshapp-btn mobile-wsp shadow-sm" target="_blank">
+    <a href="https://wa.me/918652277002" data-action="share/whatsapp/share" class="whatshapp-btn mobile-wsp shadow-sm"
+        target="_blank">
         <i class="fa fa-whatsapp whatsapp-l"></i>
     </a>
     <!-------------------- End  whatshapp button ------------------ -->
 
-  <!-- footer area start -->
-  <footer class="bg-light">
+    <!-- footer area start -->
+    <footer class="bg-light">
 
-    <!-- footer top area start -->
-    <div class="footer-top pt-50 pb-50">
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-lg-3 col-md-6 col-sm-6">
-                    <div class="footer-single-widget">
-                        <div class="widget-title">
-                            <div class="footer-logo mb-30">
-                                <a href="index.html">
-                                    <img src="assets/img/logo/logo.png" alt="">
-                                </a>
+        <!-- footer top area start -->
+        <div class="footer-top pt-50 pb-50">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="footer-single-widget">
+                            <div class="widget-title">
+                                <div class="footer-logo mb-30">
+                                    <a href="index.html">
+                                        <img src="assets/img/logo/logo.png" alt="">
+                                    </a>
+                                </div>
                             </div>
-                        </div>
-                        <div class="widget-body">
-                            <p>We are Atri Copier ( Estd 2003 ). Firstly please accept our sincere thanks for
-                                think to give us a chance of your service.</p>
-                            <!-- <div class="payment-method">
+                            <div class="widget-body">
+                                <p>We are Atri Copier ( Estd 2003 ). Firstly please accept our sincere thanks for
+                                    think to give us a chance of your service.</p>
+                                <!-- <div class="payment-method">
                                 <h4>payment</h4>
                                 <img src="assets/img/payment/payment.png" alt="">
                             </div> -->
+                            </div>
                         </div>
-                    </div>
-                </div> <!-- single widget end -->
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="footer-single-widget">
-                        <div class="widget-title">
-                            <h4>Information</h4>
-                        </div>
-                        <div class="widget-body">
-                            <div class="footer-useful-link">
-                                <ul>
-                                    <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Atri &
-                                            Printer on rent </a></li>
-                                    <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Toner
-                                            Recycle under Cartridge+ Brand </a></li>
-                                    <!-- <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Laptop
+                    </div> <!-- single widget end -->
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                        <div class="footer-single-widget">
+                            <div class="widget-title">
+                                <h4>Information</h4>
+                            </div>
+                            <div class="widget-body">
+                                <div class="footer-useful-link">
+                                    <ul>
+                                        <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Atri &
+                                                Printer on rent </a></li>
+                                        <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Toner
+                                                Recycle under Cartridge+ Brand </a></li>
+                                        <!-- <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Laptop
                                             on rent </a></li>
                                     <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Laptop
                                             sale </a></li> -->
-                                    <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Printer
-                                            & Atri Sale </a></li>
-                                    <!-- <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Laptop
+                                        <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Printer
+                                                & Atri Sale </a></li>
+                                        <!-- <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Laptop
                                             Board Level Repairing </a></li> -->
-                                    <li><a href="#"><i class="fa fa-angle-right mr-2"
-                                                aria-hidden="true"></i>In-house Digital Printing </a></li>
-                                    <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>IT
-                                            Solution </a></li>
-                                    <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Bulk
-                                            Documents Scanning </a></li>
+                                        <li><a href="#"><i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>In-house Digital Printing </a></li>
+                                        <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>IT
+                                                Solution </a></li>
+                                        <li><a href="#"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Bulk
+                                                Documents Scanning </a></li>
 
-                                </ul>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                </div> <!-- single widget end -->
-                <div class="col-lg-2 col-md-6 col-sm-6">
-                    <div class="footer-single-widget">
-                        <div class="widget-title">
-                            <h4>Menu</h4>
-                        </div>
-                        <div class="widget-body">
-                            <div class="footer-useful-link">
-                                <ul>
-                                    <li><a href="index.html"><i class="fa fa-angle-right mr-2"
-                                                aria-hidden="true"></i>Home</a></li>
-                                    <li><a href="about.html"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>about
-                                            us</a></li>
-                                    <li><a href="all_products.html"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>All
-                                            Products </a></li>
-                                    <li><a href="mps-services.html"><i class="fa fa-angle-right mr-2"
-                                                aria-hidden="true"></i>Services</a></li>
-                                    <li><a href="contact-us.html"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Contact
-                                            Us</a></li>
-                                    <li><a href="hiring.html"><i class="fa fa-angle-right mr-2"
-                                                aria-hidden="true"></i>HIRING</a></li>
-                                    <li><a href="all_products.html"> <i class="fa fa-angle-right mr-2"
-                                                aria-hidden="true"></i>Printer On Rent</a></li>
-                                    <li><a href="all_products.html"><i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Laptop
-                                            On Rent</a></li>
-                                    <li><a href="all_products.html"> <i class="fa fa-angle-right mr-2" aria-hidden="true"></i>Toner
-                                            Cartridges</a></li>
-                                </ul>
+                    </div> <!-- single widget end -->
+                    <div class="col-lg-2 col-md-6 col-sm-6">
+                        <div class="footer-single-widget">
+                            <div class="widget-title">
+                                <h4>Menu</h4>
+                            </div>
+                            <div class="widget-body">
+                                <div class="footer-useful-link">
+                                    <ul>
+                                        <li><a href="index.html"><i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>Home</a></li>
+                                        <li><a href="about.html"><i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>about
+                                                us</a></li>
+                                        <li><a href="all_products.html"><i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>All
+                                                Products </a></li>
+                                        <li><a href="mps-services.html"><i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>Services</a></li>
+                                        <li><a href="contact-us.html"><i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>Contact
+                                                Us</a></li>
+                                        <li><a href="hiring.html"><i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>HIRING</a></li>
+                                        <li><a href="all_products.html"> <i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>Printer On Rent</a></li>
+                                        <li><a href="all_products.html"><i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>Laptop
+                                                On Rent</a></li>
+                                        <li><a href="all_products.html"> <i class="fa fa-angle-right mr-2"
+                                                    aria-hidden="true"></i>Toner
+                                                Cartridges</a></li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                </div> <!-- single widget end -->
+                    </div> <!-- single widget end -->
 
-                <div class="col-lg-3 col-md-6 col-sm-6">
-                    <div class="footer-single-widget">
-                        <div class="widget-title">
-                            <h4>contact us</h4>
-                        </div>
-                        <div class="widget-body">
-                            <div class="footer-useful-link">
-                                <ul>
-                                        <li><span class="fa fa-map mr-2"></span> 21th Floor, 2102, P4, LBS Road, Opp R City Mall, Ghatkopar (W), Mumbai-400 086.</li>
-                                        <li><span class="fa fa-envelope mr-2"></span>  atri@atricopier.com</li>
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="footer-single-widget">
+                            <div class="widget-title">
+                                <h4>contact us</h4>
+                            </div>
+                            <div class="widget-body">
+                                <div class="footer-useful-link">
+                                    <ul>
+                                        <li><span class="fa fa-map mr-2"></span> 21th Floor, 2102, P4, LBS Road, Opp R
+                                            City Mall, Ghatkopar (W), Mumbai-400 086.</li>
+                                        <li><span class="fa fa-envelope mr-2"></span> atri@atricopier.com</li>
                                         <li><span class="fa fa-phone mr-2"></span> <strong>+91-86522 77002</strong></li>
                                     </ul>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                </div> <!-- single widget end -->
+                    </div> <!-- single widget end -->
 
+                </div>
             </div>
         </div>
-    </div>
-    <!-- footer top area end -->
-    <!-- footer bottom area start -->
-    <div class="footer-bottom">
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-12">
-                    <div class="footer-bottom-content">
-                        <div class="footer-copyright">
-                            <p>Copyright &copy; 2022 <b>Atri Copier</b> <i class="fa fa-heart text-danger"></i> All
-                                rights reserved.</p>
-                        </div>
-                        <!-- <div class="footer-custom-link">
+        <!-- footer top area end -->
+        <!-- footer bottom area start -->
+        <div class="footer-bottom">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="footer-bottom-content">
+                            <div class="footer-copyright">
+                                <p>Copyright &copy; 2022 <b>Atri Copier</b> <i class="fa fa-heart text-danger"></i> All
+                                    rights reserved.</p>
+                            </div>
+                            <!-- <div class="footer-custom-link">
                             <a href="#">Brands</a>
                             <a href="#">Specials</a>
                         </div> -->
-                        <div class="link-follow">
-                            <!-- <a href="https://www.facebook.com/"><i class="fa fa-facebook"></i></a>
+                            <div class="link-follow">
+                                <!-- <a href="https://www.facebook.com/"><i class="fa fa-facebook"></i></a>
                             <a href="https://instagram.com/"><i class="fa fa-instagram"></i></a>
                             <a href="https://twitter.com/"><i class="fa fa-twitter"></i></a> -->
-                            <a href="https://linkedin.com/"><i class="fa fa-linkedin"></i></a>
-                            <!-- <a href="https://www.youtube.com/"><i class="fa fa-youtube"></i></a> -->
+                                <a href="https://linkedin.com/"><i class="fa fa-linkedin"></i></a>
+                                <!-- <a href="https://www.youtube.com/"><i class="fa fa-youtube"></i></a> -->
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- footer bottom area end -->
-</footer>
-<!-- footer area end -->
+        <!-- footer bottom area end -->
+    </footer>
+    <!-- footer area end -->
 
     <!-- Quick view modal start -->
     <div class="modal fade" id="quickk_view">
@@ -577,7 +626,7 @@
     </div>
     <!-- Quick view modal end -->
 
-    
+
     <!-- special offer modal  -->
     <div class="modal fade" id="specialOfferModal" tabindex="-1" aria-labelledby="specialOfferModalLabel"
         aria-hidden="true">
@@ -594,46 +643,51 @@
                         <img src="assets/img/banner/discount-banner.jpg" alt="">
                     </div>
 
-                    <form role="form" method="post" id="superOfferForm" name="superOfferForm" >
+                    <form role="form" method="post" id="superOfferForm" name="superOfferForm">
                         <div class="sf-form">
                             <div class="form-group">
                                 <label for="inputName">Name</label>
-                                <input type="text" class="form-control" id="offer_name" name="offer_name" onkeyup="isNull(this.id)">
-								<font color="#FF0000" size="-5">
-									<span class="val-msg">
-									</span>
-								</font>
+                                <input type="text" class="form-control" id="offer_name" name="offer_name"
+                                    onkeyup="isNull(this.id)">
+                                <font color="#FF0000" size="-5">
+                                    <span class="val-msg">
+                                    </span>
+                                </font>
                             </div>
                             <div class="form-group">
                                 <label for="inputEmail">Email</label>
-                                <input type="email" class="form-control" id="offer_email" name="offer_email" onkeyup="return isEmail(this.id)">
-								<font color="#FF0000" size="-5">
-									<span class="val-msg">
-									</span>
-								</font>
+                                <input type="email" class="form-control" id="offer_email" name="offer_email"
+                                    onkeyup="return isEmail(this.id)">
+                                <font color="#FF0000" size="-5">
+                                    <span class="val-msg">
+                                    </span>
+                                </font>
                             </div>
                             <div class="form-group">
                                 <label for="inputphone">Phone</label>
-                                <input type="text" class="form-control" id="offer_phone" name="offer_phone"  onkeypress="return isNum(event)" onblur="isMobile(this.id)" maxlength="11">
-								<font color="#FF0000" size="-5">
-									<span class="val-msg">
-									</span>
-								</font>
+                                <input type="text" class="form-control" id="offer_phone" name="offer_phone"
+                                    onkeypress="return isNum(event)" onblur="isMobile(this.id)" maxlength="11">
+                                <font color="#FF0000" size="-5">
+                                    <span class="val-msg">
+                                    </span>
+                                </font>
                             </div>
                             <div class="form-group">
                                 <label for="sftextMessage">Message</label>
-                                <textarea class="form-control" name="offer_message" id="offer_message" placeholder="Your Message Here" rows="7" onkeyup="isNull(this.id)"></textarea>
-								<font color="#FF0000" size="-5">
-									<span class="val-msg">
-									</span>
-								</font>
+                                <textarea class="form-control" name="offer_message" id="offer_message"
+                                    placeholder="Your Message Here" rows="7" onkeyup="isNull(this.id)"></textarea>
+                                <font color="#FF0000" size="-5">
+                                    <span class="val-msg">
+                                    </span>
+                                </font>
                             </div>
                             <!--<div class="form-group text-center">
                                 <a href="" type="button" class="btn btn-primary">Submit</a>
                             </div>-->
                         </div>
                     </form>
-                    <a href="javascript:void(0)" class="btn btn-primary" id="btnSuperOffer" onclick="superOffer()">Submit</a>
+                    <a href="javascript:void(0)" class="btn btn-primary" id="btnSuperOffer"
+                        onclick="superOffer()">Submit</a>
 
                 </div>
 
@@ -657,46 +711,50 @@
                         <img src="assets/img/banner/discount-banner.jpg" alt="">
                     </div> -->
 
-                    <form role="form" method="post" id="freeDemoForm" name="freeDemoForm" >
+                    <form role="form" method="post" id="freeDemoForm" name="freeDemoForm">
                         <div class="sf-form">
                             <div class="form-group">
                                 <label for="inputName">Name</label>
                                 <input type="text" class="form-control" id="name" name="name" onkeyup="isNull(this.id)">
-								<font color="#FF0000" size="-5">
-									<span class="val-msg">
-									</span>
-								</font>
+                                <font color="#FF0000" size="-5">
+                                    <span class="val-msg">
+                                    </span>
+                                </font>
                             </div>
                             <div class="form-group">
                                 <label for="inputEmail">Email</label>
-                                <input type="email" class="form-control" id="email" name="email" onkeyup="return isEmail(this.id)">
-								<font color="#FF0000" size="-5">
-									<span class="val-msg">
-									</span>
-								</font>
+                                <input type="email" class="form-control" id="email" name="email"
+                                    onkeyup="return isEmail(this.id)">
+                                <font color="#FF0000" size="-5">
+                                    <span class="val-msg">
+                                    </span>
+                                </font>
                             </div>
                             <div class="form-group">
                                 <label for="inputphone">Phone</label>
-                                <input type="text" class="form-control" id="phone" name="phone"  onkeypress="return isNum(event)" onblur="isMobile(this.id)" maxlength="11">
-								<font color="#FF0000" size="-5">
-									<span class="val-msg">
-									</span>
-								</font>
+                                <input type="text" class="form-control" id="phone" name="phone"
+                                    onkeypress="return isNum(event)" onblur="isMobile(this.id)" maxlength="11">
+                                <font color="#FF0000" size="-5">
+                                    <span class="val-msg">
+                                    </span>
+                                </font>
                             </div>
                             <div class="form-group">
                                 <label for="sftextMessage">Message</label>
-                                <textarea class="form-control" name="message" id="message" placeholder="Your Message Here" rows="7" onkeyup="isNull(this.id)"></textarea>
-								<font color="#FF0000" size="-5">
-									<span class="val-msg">
-									</span>
-								</font>
+                                <textarea class="form-control" name="message" id="message"
+                                    placeholder="Your Message Here" rows="7" onkeyup="isNull(this.id)"></textarea>
+                                <font color="#FF0000" size="-5">
+                                    <span class="val-msg">
+                                    </span>
+                                </font>
                             </div>
                             <!--<div class="form-group text-center">
                                 <a href="" type="button" class="btn btn-primary">Submit</a>
                             </div>-->
                         </div>
                     </form>
-                    <button type="submit" class="btn btn-lg btn-success btn-block" id="btnFreeDemo" onclick="freeDemo()">Submit →</button>
+                    <button type="submit" class="btn btn-lg btn-success btn-block" id="btnFreeDemo"
+                        onclick="freeDemo()">Submit →</button>
 
                 </div>
 
@@ -704,28 +762,28 @@
         </div>
     </div>
     <!--End free demo modal  -->
-    
-	<!-- Thank you modal -->
-	<div class="container">
-		<!-- The Modal -->
-		<div class="modal fade" id="thankModal">
-			<div class="modal-dialog modal-dialog-centered">
-				<div class="modal-content">
-					<!-- Modal Header -->
-					<!-- Modal body -->
-					<div class="modal-body">
-						<div class="thank-content">
-							<h3>Thank You!</h3>
-						</div>
-					</div>
-					<!-- Modal footer -->
-					<div class="modal-footer">
-						<button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+
+    <!-- Thank you modal -->
+    <div class="container">
+        <!-- The Modal -->
+        <div class="modal fade" id="thankModal">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <!-- Modal Header -->
+                    <!-- Modal body -->
+                    <div class="modal-body">
+                        <div class="thank-content">
+                            <h3>Thank You!</h3>
+                        </div>
+                    </div>
+                    <!-- Modal footer -->
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
 
     <!-- all js include here -->

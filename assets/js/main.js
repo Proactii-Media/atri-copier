@@ -649,38 +649,39 @@
 	        dots:false,
 	    });
 
-		// Testimonial active
-		var testimonial = $('.testimonial-active');
-			testimonial.owlCarousel({
-			loop: true,
-			margin: 30,
-			autoplay: true,
-			dots:true,
-	        stagePadding: 0,
-			smartSpeed: 700,
-			responsive:{
-				0:{
-				   items:1
-			   },
+	
+// Testimonial active
+var testimonial = $('.testimonial-active');
 
-			   480:{
-				   items:2,
-				   dots: false
-			   },
-		
-			   768:{
-				   items:2
-			   },
+testimonial.owlCarousel({
+    loop: true,
+    margin: 25,
+    autoplay: true,
+    autoplayTimeout: 3500,
+    autoplayHoverPause: true,
+    dots: true,
+    nav: false,
+    stagePadding: 0,
+    smartSpeed: 700,
+    responsive: {
+        0: {
+            items: 1
+        },
+        480: {
+            items: 1
+        },
+        768: {
+            items: 2
+        },
+        992: {
+            items: 2
+        },
+        1200: {
+            items: 2
+        }
+    }
+});
 
-			   992:{
-				   items:1
-			   },
-
-			  1100:{
-				   items:1
-			   }
-		   }
-		});
 
 		// Testimonial active
 		var pro_gallery = $('.product-gallery-active');
