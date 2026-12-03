@@ -1473,6 +1473,7 @@
 
     .shop-product-wrap.list .sinrato-list-item {
         display: block;
+        
     }
 
     .sinrato-thumb {
@@ -1779,6 +1780,7 @@
 
     .shop-product-wrap.list .sinrato-list-item {
         display: block;
+        text-align: -webkit-center;
     }
 
     .sinrato-thumb {
