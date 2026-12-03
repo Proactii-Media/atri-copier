@@ -2831,19 +2831,35 @@
     <!-- ===== Category filter script (keep after the section) ===== -->
 
     <script>
-        (function () {
-            var CATS = [
-                ['a3-bw-mfp', 'A3 B&W LaserJet MFP'],
-                ['a4-bw-mfp', 'A4 B&W LaserJet MFP'],
-                ['a3-color-mfp', 'A3 <span class="name-skyblue">C</span><span class="name-red">O</span><span class="name-purple">L</span><span class="name-nevyblue">O</span><span class="name-maroon">R</span> LaserJet MFP'],
-                ['a4-color-mfp', 'A4 <span class="name-skyblue">C</span><span class="name-red">O</span><span class="name-purple">L</span><span class="name-nevyblue">O</span><span class="name-maroon">R</span> LaserJet MFP'],
-                ['a3-bw-printer', 'A3 B&W LaserJet Printer'],
-                ['a4-bw-printer', 'A4 B&W LaserJet Printer'],
-                ['a4-color-printer', 'A4 <span class="name-skyblue">C</span><span class="name-red">O</span><span class="name-purple">L</span><span class="name-nevyblue">O</span><span class="name-maroon">R</span> LaserJet Printer'],
-                ['a4-color-inkjet', 'A4 <span class="name-skyblue">C</span><span class="name-red">O</span><span class="name-purple">L</span><span class="name-nevyblue">O</span><span class="name-maroon">R</span> InkJet MFP'],
-                ['scanner', 'Scanner'],
-                ['plotter', 'Large Format Plotter']
-            ];
+(function () {
+    var CATS = [
+        ['a4-bw-printer-only', 'A4 - B&W - LaserJet - Only Printer'],
+        ['a4-bw-printer-network-duplex', 'A4 - B&W - LaserJet - Network & Duplex'],
+        ['a4-bw-mfp', 'A4 - B&W - LaserJet - MFP - Network / ADF / Duplex'],
+        ['a4-color-printer', 'A4 - <span class="name-skyblue">C</span><span class="name-red">O</span><span class="name-purple">L</span><span class="name-nevyblue">O</span><span class="name-maroon">R</span> - LaserJet - Network'],
+        ['a4-color-mfp', 'A4 - <span class="name-skyblue">C</span><span class="name-red">O</span><span class="name-purple">L</span><span class="name-nevyblue">O</span><span class="name-maroon">R</span> - LaserJet - MFP - Network / ADF / Duplex'],
+        ['a4-color-inkjet', 'A4 - <span class="name-skyblue">C</span><span class="name-red">O</span><span class="name-purple">L</span><span class="name-nevyblue">O</span><span class="name-maroon">R</span> - InkJet - MFP'],
+        ['a3-bw-mfp', 'A3 - B&W - LaserJet - MFP - Network / ADF / Duplex'],
+        ['a3-bw-mfp-heavy-duty', 'A3 - B&W - LaserJet - MFP - Network / ADF / Duplex - Heavy Duty'],
+        ['a3-color-mfp', 'A3 - <span class="name-skyblue">C</span><span class="name-red">O</span><span class="name-purple">L</span><span class="name-nevyblue">O</span><span class="name-maroon">R</span> - LaserJet - MFP - Network / ADF / Duplex'],
+        ['plotter', 'Large Format Plotter - <span class="name-skyblue">C</span><span class="name-red">O</span><span class="name-purple">L</span><span class="name-nevyblue">O</span><span class="name-maroon">R</span>'],
+        ['scanner', 'Scanner']
+    ];
+
+    var FIX = {
+        'a4-bw-printer-only': ['P-1', 'P-2', 'pm-25'],
+        'a4-bw-printer-network-duplex': ['P-9', 'P-14', 'pm-19'],
+        'a3-bw-mfp-heavy-duty': ['P-6', 'P-7']
+    };
+
+    Object.keys(FIX).forEach(function (cat) {
+        FIX[cat].forEach(function (name) {
+            var img = document.querySelector('.shop-product-wrap img[src$="/' + name + '.png"]');
+            if (img) {
+                img.closest('[data-cat]').setAttribute('data-cat', cat);
+            }
+        });
+    });
 
             var grid = document.querySelector('.shop-product-wrap');
             var list = document.getElementById('categoryList');
