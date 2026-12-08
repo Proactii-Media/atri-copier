@@ -6459,6 +6459,10 @@ label {
     border-top-color: var(--brand-yellow);
 }
 
+.price-box {
+    padding-top: 10px;
+}
+
 .brand-counter .card-yellow .count-items-icons {
     background: var(--brand-yellow);
     color: var(--brand-black);
@@ -6478,6 +6482,12 @@ label {
     .brand-counter {
         padding: 40px 0;
     }
+    .category-box {
+    background: #f1eded;
+}
+.category-list .count {
+ background: #ffffff;
+}
 
     .brand-counter .counter-card {
         padding: 30px 15px;
