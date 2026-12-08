@@ -6292,15 +6292,7 @@ label {
     color: #777
 }
 
-@media (max-width:991px) {
-    .category-box {
-        display: none
-    }
 
-    .category-select {
-        display: block
-    }
-}
 
 /* equal height product boxes */
 .shop-product-wrap.grid {
